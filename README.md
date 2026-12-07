@@ -5,6 +5,7 @@ A Python-based simulation tool that models a fixed-income trading desk making ma
 ## Key Features
 - **Dynamic Pricing & Spreads:** Calculates DV01 and modified duration dynamically, widening spreads based on order size and market volatility.
 - **Inventory Risk Management:** Implements skew pricing and hard inventory limits (±500 bonds) to prevent runaway directional exposure.
+- **Varying Amount of Orders:** Implements varying orders per day based on market volatility.
 - **Funding & Repo Integration:** Tracks daily overnight repo financing costs when cash balances drop below zero.
 - **Robust Data Pipeline:** Integrates with the FRED API to fetch historical yields, computes rolling volatility indexes, and enforces strict date boundaries.
 - **Interactive CLI:** Features custom validation for date ranges (YYYYMMDD) and reproducible test runs via seed control.
