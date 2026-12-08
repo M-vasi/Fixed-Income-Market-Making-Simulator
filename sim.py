@@ -121,7 +121,7 @@ def simulation(starting_cash, starting_inventory, df_market):
         dv01, bond_price = calculated_dv01(1000,50,current_periodic_rate,5,2)
 
         bid_price, ask_price = quotes(dv01, bond_price, position_inventory, 100, volatility_index)
-        daily_trades = int(random.randint(10, 50) * volatility_index)
+        daily_trades = int(random.randint(4, 8) * volatility_index)
 
         for j in range(daily_trades):
             action = random.choice(["buy","sell"])
